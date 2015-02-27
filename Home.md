@@ -3,11 +3,11 @@ ChatServer is an extension of SimpleChat
 Things that were modified are:
 
 * Clients are managed with two nested lists, Rooms, and RoomList.
-
 * Rooms can be set to closed, and have a max size.
-
-* If a client joins a room that is full, will push client to the default public room.
-
-* Clients will be able to create a room/lobby to be able to play TicTacToe. The Game Lobby will have a Room Limit of 2, and not allow other connections.
-
-* Make code reusable to be able to add more games in future.
+* When client joins a room that is full or closed, will push client to the default public room.
+* Clients able to create a room/lobby to be able to play TicTacToe (GUI extending JFrame). The Game Lobby will have a Room Limit of 2, and not allow other connections.
+* Reusable to be able to add more games in future.
+* Login Dialog Box for client when connection to server (optional)
+* Clients be able to change font name/size/style. (optional)
+** Client be able to save their profile settings in a local text file for their font preferences.
+* Server Authenticate the Login Dialog. 
