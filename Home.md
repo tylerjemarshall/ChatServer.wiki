@@ -9,5 +9,5 @@ Things that were modified are:
 * Reusable to be able to add more games in future.
 * Login Dialog Box for client when connection to server (optional)
 * Clients be able to change font name/size/style. (optional)
-** Client be able to save their profile settings in a local text file for their font preferences.
+* Client be able to save their profile settings in a local text file for their font preferences.
 * Server Authenticate the Login Dialog. 
