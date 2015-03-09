@@ -3,6 +3,9 @@
 * Changing from _Jtextarea_ to _Jtextpane_ for custom user color options
 
 * Implement server commands; _#quit_, _#stop_, _#close_, _#start_, _#getPort_, _#allowyell_ (framework problem #3)
+[
+
+]
 
 * Room authentication (passwords)
 
