@@ -1,4 +1,4 @@
-## Scope tasks for finished product (priority of order)**☐**
+## Scope tasks for finished product (priority of order)
 
 * Changing from _Jtextarea_ to _Jtextpane_ for custom user color options**☐**
 
