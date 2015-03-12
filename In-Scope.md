@@ -4,7 +4,7 @@
 
 * Implement server commands; _#quit_, _#stop_, _#close_, _#start_, _#getPort_, _#allowyell_ (framework problem #3)**☑**
 
-* Room authentication (passwords)**☐**
+* Room authentication (passwords)**☑**
 
 * Admin commands for room (change password, move users from room, set room capacity)**☐**
 
