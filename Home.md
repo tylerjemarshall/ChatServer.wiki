@@ -6,8 +6,8 @@ Included features are:
 * Clients are managed with two nested lists, Room, and RoomList.
 * Rooms can be set to private, with password Authentication, and have a max size.
 * When client joins a room that is private, will be prompted for a password.
-* When client joins a full room, will be pushed to the default room. 
-* Authentication for connecting clients with a registered Password and Username. (Not completed yet)
+* When client joins a full room, will be pushed to the default room (commons). 
+* Authentication for connecting clients with a registered Password and Username.
 
 **Client Side**
 * Login Dialog Box for client when connection to server, with password Authentication (Authentication part not done yet)
@@ -15,7 +15,7 @@ Included features are:
 * ComboBox will provide a "Create Room" option, which will create a Dialog Box to create a new room.
 * Display a List for a list of other clients in the same room as you.
 * Client be able to save their profile settings in a local text file for their font preferences. (Saving not done)
-* Clients be able to change font name/size/style. (Need to change JTextArea to JTextPane for more customization)
+* Clients be able to change font name/size/style.
 
-**Mini-Games!**
-* So far only have TicTacToe working. Each move is echoed by the EchoServer. Not completed yet.
+**Mini-Games**
+* So far only have TicTacToe working. Each move is echoed by the EchoServer.
