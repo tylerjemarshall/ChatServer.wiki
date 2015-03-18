@@ -1,5 +1,4 @@
 ### Major list of requirements (In scope)
-
 **Server Side**
 * Clients are managed with two nested lists, Room, and RoomList.
 * Rooms can be set to private, with password Authentication, and have a max size.
@@ -19,7 +18,6 @@
 * Have a game with minor functionality to work online. (TicTacToe)
 
 ### Minor list of requirements (Out of scope)
-
 **Server Side**
 * Authentication for connecting clients with a registered Password and Username.
 
